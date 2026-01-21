@@ -10,7 +10,7 @@ import {
 
 export function Navbar() {
   return (
-    <nav className="w-full px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between">
+    <nav className="w-full px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between border-b border-border">
       {/* Logo */}
       <div className="flex-shrink-0">
         <Link href="/" className="text-xl font-bold text-foreground">
@@ -32,6 +32,9 @@ export function Navbar() {
           </NavigationMenuItem>
           <NavigationMenuItem>
             <NavigationMenuLink href="/#contact">문의</NavigationMenuLink>
+          </NavigationMenuItem>
+          <NavigationMenuItem>
+            <NavigationMenuLink href="/blog">블로그</NavigationMenuLink>
           </NavigationMenuItem>
         </NavigationMenuList>
       </NavigationMenu>
